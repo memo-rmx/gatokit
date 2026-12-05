@@ -1,0 +1,35 @@
+# Secretos y entornos
+.env*
+*.key
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Renders, trabajo y salidas (se regeneran)
+.trabajo/
+.parche-*/
+salida/
+final/
+render/
+*.mp4
+*.mov
+*.mkv
+*.m4a
+*.wav
+*.flac
+*.mp3
+*.yuv
+*.zip
+
+# Cachés del análisis (se regeneran con analisis/medir_reuso.py)
+analisis/*.json
+
+# Material de referencia de los cortos (vive en el PC, no en el repo)
+ejemplos/*/referencia/

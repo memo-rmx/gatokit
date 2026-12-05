@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gatokit"
+version = "0.1.0"
+description = "Caja de herramientas común para los cortos de GatoBeatles"
+requires-python = ">=3.10"
+dependencies = ["numpy", "opencv-python", "pillow", "tomli; python_version < '3.11'"]
+
+[project.optional-dependencies]
+parche = ["av"]
+imagen = ["openai"]
+whisper = ["faster-whisper"]
+pruebas = ["pytest", "av"]
+todo = ["av", "openai", "faster-whisper", "pytest"]
+
+[project.scripts]
+gatokit = "gatokit.cli:main"
+nuevo-corto = "gatokit.cli:main_nuevo"
+
+[tool.setuptools.packages.find]
+include = ["gatokit*"]
+
+[tool.setuptools.package-data]
+gatokit = ["plantilla/**/*", "plantilla/*", "contrib/*", "efectos/*"]

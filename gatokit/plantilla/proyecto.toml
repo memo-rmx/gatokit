@@ -1,0 +1,35 @@
+# Todo es opcional: sin este archivo se usan 1080×1920, 24 fps, h264 crf 15.
+[proyecto]
+nombre = "{{cancion}}"
+# ancho = 1080
+# alto = 1920
+# fps = 24
+
+[audio]
+# mezcla = "audio/mezcla.m4a"   # una sola mezcla corre por debajo de todos los cortes
+# inicio = 0.0                   # segundo del audio fuente que corresponde al cuadro 0
+
+# Un plano libre: cualquier código en planos/*.py que defina cuadro(f, ctx) o image_at(f) o render(f)
+[[planos]]
+nombre = "apertura"
+inicio = 0
+fin = 48
+script = "planos/apertura.py"
+
+# Un plano por capas, con efectos del kit o de ideas/:
+[[planos]]
+nombre = "rotulo"
+inicio = 48
+fin = 96
+capas = [
+  { efecto = "fondo", color = [30, 24, 20] },
+  { efecto = "texto", texto = "{{cancion}}", x = 80, y = 960 },
+  { efecto = "grano", fuerza = 5 },
+]
+
+# Un ensayo aprobado, en su posición musical exacta:
+# [[planos]]
+# nombre = "relevo"
+# inicio = 96
+# fin = 216
+# video = "ensayos/relevo.mp4"

@@ -1,0 +1,57 @@
+# Propuesta desde montar.py (no modifica la carpeta original)
+[proyecto]
+nombre = "while-my-guitar-gently-weeps"
+
+[[planos]]
+nombre = "estudio"
+inicio = 0
+fin = 126
+script = "planos/estudio.py"  # o video = "..." para un ensayo aprobado
+
+[[planos]]
+nombre = "frase"
+inicio = 126
+fin = 216
+script = "planos/frase.py"  # o video = "..." para un ensayo aprobado
+
+[[planos]]
+nombre = "acustica"
+inicio = 216
+fin = 263
+script = "planos/acustica.py"  # o video = "..." para un ensayo aprobado
+
+[[planos]]
+nombre = "titulo"
+inicio = 263
+fin = 378
+script = "planos/titulo.py"  # o video = "..." para un ensayo aprobado
+
+[[planos]]
+nombre = "relevo"
+inicio = 378
+fin = 498
+script = "planos/relevo.py"  # o video = "..." para un ensayo aprobado
+
+[[planos]]
+nombre = "lucy"
+inicio = 498
+fin = 609
+script = "planos/lucy.py"  # o video = "..." para un ensayo aprobado
+
+[[planos]]
+nombre = "escucha"
+inicio = 609
+fin = 683
+script = "planos/escucha.py"  # o video = "..." para un ensayo aprobado
+
+[[planos]]
+nombre = "dos-cuerdas"
+inicio = 683
+fin = 830
+script = "planos/dos-cuerdas.py"  # o video = "..." para un ensayo aprobado
+
+[[planos]]
+nombre = "estudio-final"
+inicio = 830
+fin = 866
+script = "planos/estudio-final.py"  # o video = "..." para un ensayo aprobado

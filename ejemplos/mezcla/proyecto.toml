@@ -1,0 +1,31 @@
+# Ejemplo: plano libre (código original de Weeps) + plano por capas con una idea propia + plano libre nuevo.
+[proyecto]
+nombre = "mezcla"
+ancho = 540     # pequeño para la prueba; sin esto serían 1080×1920
+alto = 960
+
+[audio]
+mezcla = "audio/tono.m4a"
+
+[[planos]]
+nombre = "acustica"
+inicio = 216
+fin = 263
+script = "../weeps-acustica/planos/acustica_cerrada.py"
+
+[[planos]]
+nombre = "notas"
+inicio = 263
+fin = 311
+capas = [
+  { efecto = "fondo", color = [28, 22, 18] },
+  { efecto = "notas_que_viajan", desde = [80, 760], hasta = [460, 220], cantidad = 5 },
+  { efecto = "texto", texto = "El rojo de Lucy", x = 40, y = 120, escala = 1.2, grosor = 2 },
+  { efecto = "grano", fuerza = 5 },
+]
+
+[[planos]]
+nombre = "radio"
+inicio = 311
+fin = 359
+script = "planos/radio.py"

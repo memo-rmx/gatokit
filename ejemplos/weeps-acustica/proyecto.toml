@@ -1,0 +1,13 @@
+# Reproducción del plano 'acustica' de While My Guitar Gently Weeps · El rojo de Lucy (cuadros 216–263).
+[proyecto]
+nombre = "weeps-acustica"
+
+# v01: el plano.py ORIGINAL, sin tocar una línea, como plano libre.
+[[planos]]
+nombre = "acustica"
+inicio = 216
+fin = 263
+script = "planos/acustica/plano.py"
+objeto = "Acustica"
+funcion = "render"
+archivos = ["planos/acustica/mano.png", "planos/acustica/madera.png", "planos/george/expresion-y-pulso.json"]
