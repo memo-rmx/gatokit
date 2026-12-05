@@ -1,3 +1,13 @@
+> **English summary.** `gatokit` is the shared toolkit behind *GatoBeatles*, a personal series of
+> hand-directed vertical animated shorts (1080×1920, 24 fps). It packages the pieces every short kept
+> rewriting — alpha compositing, mouth/eyelid morphing, arm and hand rigs, objects with inertia, ink-style
+> on-screen drawings, camera moves, frame clock and audio-onset alignment, cached rendering, single-mix
+> ffmpeg montage, surgical segment patching and phone-size review sheets — while keeping full creative
+> freedom: a shot can be a free-form script, a declarative layer list, or an approved rehearsal video, and
+> any new idea dropped into `ideas/` becomes usable immediately and can later be promoted into the library
+> (`gatokit promover`). It was extracted from real production code (measured reuse: see `analisis/REUSO.md`)
+> and validated by re-rendering an existing shot pixel-identically (47/47 frames). Docs below are in Spanish.
+
 # gatokit · la caja de herramientas de GatoBeatles
 
 `gatokit` junta en un solo paquete las piezas que los cortos ya reescriben una y otra vez
